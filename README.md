@@ -36,7 +36,16 @@
 
 ## Achievements
 
-- **RSTW 2024:** 1st place, line following robot
+<table>
+  <tr>
+    <td width="80%" valign="middle">
+      <b>RSTW 2024:</b> 1st place, line following robot
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <img src="images/sticker-wink.webp" width="90" alt="Miyabi winking"/>
+    </td>
+  </tr>
+</table>
 
 ## Currently
 
@@ -51,6 +60,8 @@
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Python, C++, JavaScript, HTML, CSS" title="Python, C++, JavaScript, HTML, CSS"/>
 
+<img align="right" width="100" src="images/sticker-desk.webp" alt="Miyabi at her desk"/>
+
 **AI & ML**<br/>
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="PyTorch, scikit-learn" title="PyTorch, scikit-learn"/>
 
@@ -64,6 +75,7 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=RynLarps&background=0E1A24&border=1E5A66&ring=E0303F&fire=E0303F&currStreakNum=6FE3F0&sideNums=6FE3F0&currStreakLabel=E0303F&sideLabels=C9D6DF&dates=7F96A3&stroke=1E5A66" width="560" alt="GitHub streak"/>
+  <img src="images/sticker-snack.webp" width="100" alt="Miyabi snacking"/>
 </p>
 
 <p align="center">
@@ -81,10 +93,7 @@
 </p>
 
 <p align="center">
-  <img src="images/sticker-wink.webp" width="90" alt=""/>
-  <img src="images/sticker-desk.webp" width="90" alt=""/>
-  <img src="images/sticker-snack.webp" width="90" alt=""/>
-  <img src="images/sticker-sleep.webp" width="90" alt=""/>
+  <img src="images/sticker-sleep.webp" width="90" alt="Miyabi asleep"/>
 </p>
 
 <p align="center">
