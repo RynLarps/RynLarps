@@ -38,11 +38,11 @@
 
 <table>
   <tr>
-    <td width="80%" valign="middle">
+    <td valign="middle">
       <b>RSTW 2024:</b> 1st place, line following robot
     </td>
-    <td width="20%" align="center" valign="middle">
-      <img src="images/sticker-wink.webp" width="90" alt="Miyabi winking"/>
+    <td width="110" align="center" valign="middle">
+      <img src="images/sticker-wink.webp" width="100" height="100" alt="Miyabi winking"/>
     </td>
   </tr>
 </table>
