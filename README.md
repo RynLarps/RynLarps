@@ -62,6 +62,10 @@ My portfolio site, built with React and Vite.
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/RynLarps/RynLarps/output/snake.svg" width="100%" alt="Contribution snake"/>
+</p>
+
+<p align="center">
   <img src="images/banner-bottom.avif" width="100%" alt="banner"/>
 </p>
 
