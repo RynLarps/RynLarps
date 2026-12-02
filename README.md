@@ -48,8 +48,6 @@
 
 ## Tech Stack
 
-<img align="right" width="130" src="images/sticker-desk.webp" alt="Miyabi at her desk"/>
-
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Python, C++, JavaScript, HTML, CSS" title="Python, C++, JavaScript, HTML, CSS"/>
 
@@ -84,6 +82,7 @@
 
 <p align="center">
   <img src="images/sticker-wink.webp" width="90" alt=""/>
+  <img src="images/sticker-desk.webp" width="90" alt=""/>
   <img src="images/sticker-snack.webp" width="90" alt=""/>
   <img src="images/sticker-sleep.webp" width="90" alt=""/>
 </p>
