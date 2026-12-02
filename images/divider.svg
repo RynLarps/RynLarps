@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24">
+  <defs>
+    <linearGradient id="base" x1="0" x2="1">
+      <stop offset="0" stop-color="#1E5A66" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#1E5A66"/>
+      <stop offset="1" stop-color="#1E5A66" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" x2="1">
+      <stop offset="0" stop-color="#6FE3F0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6FE3F0"/>
+      <stop offset="1" stop-color="#6FE3F0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11" width="900" height="2" fill="url(#base)"/>
+  <rect x="-180" y="11" width="180" height="2" fill="url(#glint)">
+    <animate attributeName="x" from="-180" to="900" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(450 12) rotate(45)">
+    <rect x="-5" y="-5" width="10" height="10" fill="#0E1A24" stroke="#E0303F" stroke-width="2"/>
+    <rect x="-2" y="-2" width="4" height="4" fill="#E0303F">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
