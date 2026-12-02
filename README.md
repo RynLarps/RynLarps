@@ -41,15 +41,15 @@
     <td valign="middle">
       <b>RSTW 2024:</b> 1st place, line following robot
     </td>
-    <td width="110" align="center" valign="middle">
-      <img src="images/sticker-wink.webp" width="100" height="100" alt="Miyabi winking"/>
+    <td width="150" align="center" valign="middle">
+      <img src="images/sticker-wink.webp" width="140" height="140" alt="Miyabi winking"/>
     </td>
   </tr>
 </table>
 
 ## Currently
 
-<img align="right" width="110" src="images/sticker-locked.webp" alt="Miyabi locked in"/>
+<img align="right" width="150" src="images/sticker-locked.webp" alt="Miyabi locked in"/>
 
 - **Training** for the IOAI 2027 Philippine team selection
 - **Studying** Python and data, classical ML, and deep learning
@@ -60,7 +60,7 @@
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Python, C++, JavaScript, HTML, CSS" title="Python, C++, JavaScript, HTML, CSS"/>
 
-<img align="right" width="100" src="images/sticker-desk.webp" alt="Miyabi at her desk"/>
+<img align="right" width="140" src="images/sticker-desk.webp" alt="Miyabi at her desk"/>
 
 **AI & ML**<br/>
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="PyTorch, scikit-learn" title="PyTorch, scikit-learn"/>
@@ -75,11 +75,14 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=RynLarps&background=0E1A24&border=1E5A66&ring=E0303F&fire=E0303F&currStreakNum=6FE3F0&sideNums=6FE3F0&currStreakLabel=E0303F&sideLabels=C9D6DF&dates=7F96A3&stroke=1E5A66" width="560" alt="GitHub streak"/>
-  <img src="images/sticker-snack.webp" width="100" alt="Miyabi snacking"/>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/RynLarps/RynLarps/output/snake.svg" width="100%" alt="Contribution snake"/>
+</p>
+
+<p align="right">
+  <img src="images/sticker-snack.webp" width="140" alt="Miyabi snacking"/>
 </p>
 
 <p align="center">
@@ -93,7 +96,7 @@
 </p>
 
 <p align="center">
-  <img src="images/sticker-sleep.webp" width="90" alt="Miyabi asleep"/>
+  <img src="images/sticker-sleep.webp" width="140" alt="Miyabi asleep"/>
 </p>
 
 <p align="center">
