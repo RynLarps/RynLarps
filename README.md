@@ -29,13 +29,13 @@ I'm Ryan, a student from Dumaguete City, Philippines. I like building things, bo
 ## Tech Stack
 
 **Languages**<br/>
-<img src="https://img.shields.io/badge/Python-0E1A24?style=flat-square&logo=python&logoColor=6FE3F0" alt="Python"/> <img src="https://img.shields.io/badge/JavaScript-0E1A24?style=flat-square&logo=javascript&logoColor=6FE3F0" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML-0E1A24?style=flat-square&logo=html5&logoColor=6FE3F0" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-0E1A24?style=flat-square&logo=css&logoColor=6FE3F0" alt="CSS"/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML, CSS" title="Python, JavaScript, HTML, CSS"/>
 
 **Frameworks**<br/>
-<img src="https://img.shields.io/badge/React-0E1A24?style=flat-square&logo=react&logoColor=6FE3F0" alt="React"/> <img src="https://img.shields.io/badge/Vue-0E1A24?style=flat-square&logo=vuedotjs&logoColor=6FE3F0" alt="Vue"/> <img src="https://img.shields.io/badge/Node.js-0E1A24?style=flat-square&logo=nodedotjs&logoColor=6FE3F0" alt="Node.js"/> <img src="https://img.shields.io/badge/Vite-0E1A24?style=flat-square&logo=vite&logoColor=6FE3F0" alt="Vite"/>
+<img src="https://skillicons.dev/icons?i=react,vue,nodejs,vite" alt="React, Vue, Node.js, Vite" title="React, Vue, Node.js, Vite"/>
 
 **Tools**<br/>
-<img src="https://img.shields.io/badge/Git-0E1A24?style=flat-square&logo=git&logoColor=6FE3F0" alt="Git"/> <img src="https://img.shields.io/badge/VS_Code-0E1A24?style=flat-square&logo=visualstudiocode&logoColor=6FE3F0" alt="VS Code"/> <img src="https://img.shields.io/badge/Godot-0E1A24?style=flat-square&logo=godotengine&logoColor=6FE3F0" alt="Godot"/> <img src="https://img.shields.io/badge/Arduino-0E1A24?style=flat-square&logo=arduino&logoColor=6FE3F0" alt="Arduino"/>
+<img src="https://skillicons.dev/icons?i=git,vscode,godot,arduino" alt="Git, VS Code, Godot, Arduino" title="Git, VS Code, Godot, Arduino"/>
 
 ## Projects
 
