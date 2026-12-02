@@ -26,7 +26,7 @@
       <b>Age:</b> 16<br/>
       <b>Based in:</b> Dumaguete City, PH<br/>
       <b>Focus:</b> AI, robotics and building stuff<br/>
-      <b>Off the clock:</b> MLBB, Zenless Zone Zero, CODM, Minecraft, Dead Cells
+      <b>Games:</b> MLBB, Zenless Zone Zero, CODM, Minecraft, Dead Cells
     </td>
     <td width="32%" align="center" valign="middle">
       <img src="images/miyabi-sticker.avif" width="180" alt="Chibi Miyabi"/>
@@ -78,4 +78,10 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RynLarps&label=Profile+views&color=1E5A66&style=flat-square" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/RynLarps?label=Followers&color=1E5A66&style=flat-square" alt="Followers"/>
+  <img src="https://img.shields.io/github/last-commit/RynLarps/RynLarps?label=Last+updated&color=1E5A66&style=flat-square" alt="Last updated"/>
+</p>
+
+<p align="center">
+  <sub>© 2026 Ryn · Dumaguete City, PH</sub>
 </p>
