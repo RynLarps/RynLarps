@@ -23,14 +23,12 @@
 <table>
   <tr>
     <td width="68%" valign="middle">
-      <sub><code>PROXY FILE // RYN</code></sub>
-      <br/><br/>
       I'm <b>Ryan</b>, a student from Dumaguete City, Philippines. I like building things, both physical and digital, messing around with new tech, and solving problems. I'm also a gamer, and I can't deny that.
       <br/><br/>
-      📍 <b>Based in</b> &nbsp;Dumaguete City, PH<br/>
-      🎯 <b>Focus</b> &nbsp;AI, robotics and building stuff<br/>
-      🏆 <b>RSTW 2024</b> &nbsp;1st place, line following robot<br/>
-      🎮 <b>Off the clock</b> &nbsp;MLBB, Zenless Zone Zero, CODM, Minecraft, Dead Cells
+      <b>Based in:</b> Dumaguete City, PH<br/>
+      <b>Focus:</b> AI, robotics and building stuff<br/>
+      <b>RSTW 2024:</b> 1st place, line following robot<br/>
+      <b>Off the clock:</b> MLBB, Zenless Zone Zero, CODM, Minecraft, Dead Cells
     </td>
     <td width="32%" align="center" valign="middle">
       <img src="images/miyabi-sticker.avif" width="180" alt="Chibi Miyabi"/>
