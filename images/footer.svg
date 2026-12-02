@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E1A24"/>
+      <stop offset="1" stop-color="#0A131B"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" x2="1">
+      <stop offset="0" stop-color="#1E5A66" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#1E5A66"/>
+      <stop offset="1" stop-color="#1E5A66" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" x2="1">
+      <stop offset="0" stop-color="#6FE3F0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6FE3F0"/>
+      <stop offset="1" stop-color="#6FE3F0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-200%" width="120%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="96" rx="6" fill="url(#panel)" stroke="#1E5A66" stroke-opacity="0.55"/>
+  <g stroke="#6FE3F0" stroke-width="2" fill="none" stroke-linecap="square">
+    <path d="M2 16V2H16"/><path d="M884 2H898V16"/><path d="M2 82V96H16"/><path d="M884 96H898V82"/>
+  </g>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+    <text x="40" y="52" font-size="30" font-weight="700" fill="#6FE3F0" letter-spacing="10">RYN</text>
+    <text x="42" y="74" font-size="11" fill="#7F96A3" letter-spacing="3">@RYNLARPS</text>
+
+    <rect x="200" y="30" width="1" height="40" fill="#1E5A66"/>
+
+    <text x="230" y="45" font-size="13" fill="#C9D6DF" letter-spacing="2">© 2026 RYN. ALL RIGHTS LARPED.</text>
+    <text x="230" y="67" font-size="11" fill="#7F96A3" letter-spacing="2">BUILT IN DUMAGUETE CITY, PH</text>
+
+    <text x="860" y="45" text-anchor="end" font-size="11" fill="#E0303F" letter-spacing="3">THANKS FOR</text>
+    <text x="860" y="67" text-anchor="end" font-size="11" fill="#E0303F" letter-spacing="3">STOPPING BY</text>
+    <rect x="846" y="73" width="14" height="2" fill="#E0303F">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0" y="117" width="900" height="2" fill="url(#base)"/>
+  <rect x="-180" y="117" width="180" height="2" fill="url(#glint)" filter="url(#glow)">
+    <animate attributeName="x" from="-180" to="900" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(450 118) rotate(45)">
+    <rect x="-5" y="-5" width="10" height="10" fill="#0E1A24" stroke="#E0303F" stroke-width="2"/>
+    <rect x="-2" y="-2" width="4" height="4" fill="#E0303F">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
