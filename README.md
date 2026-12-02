@@ -29,7 +29,7 @@ I'm Ryan, a student from Dumaguete City, Philippines. I like building things, bo
 ## Tech Stack
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML, CSS" title="Python, JavaScript, HTML, CSS"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Python, C++, JavaScript, HTML, CSS" title="Python, C++, JavaScript, HTML, CSS"/>
 
 **Frameworks**<br/>
 <img src="https://skillicons.dev/icons?i=react,vue,nodejs,vite" alt="React, Vue, Node.js, Vite" title="React, Vue, Node.js, Vite"/>
