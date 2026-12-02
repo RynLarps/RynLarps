@@ -40,11 +40,15 @@
 
 ## Currently
 
+<img align="right" width="110" src="images/sticker-locked.webp" alt="Miyabi locked in"/>
+
 - **Training** for the IOAI 2027 Philippine team selection
 - **Studying** Python and data, classical ML, and deep learning
 - **Aiming** for the national final in February 2027
 
 ## Tech Stack
+
+<img align="right" width="130" src="images/sticker-desk.webp" alt="Miyabi at her desk"/>
 
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Python, C++, JavaScript, HTML, CSS" title="Python, C++, JavaScript, HTML, CSS"/>
@@ -76,6 +80,12 @@
   <img src="https://komarev.com/ghpvc/?username=RynLarps&label=PROFILE+VIEWS&color=1E5A66&labelColor=0E1A24&style=for-the-badge" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/RynLarps?label=FOLLOWERS&labelColor=0E1A24&color=1E5A66&style=for-the-badge" alt="Followers"/>
   <img src="https://img.shields.io/github/last-commit/RynLarps/RynLarps?label=LAST+UPDATED&labelColor=0E1A24&color=1E5A66&style=for-the-badge" alt="Last updated"/>
+</p>
+
+<p align="center">
+  <img src="images/sticker-wink.webp" width="90" alt=""/>
+  <img src="images/sticker-snack.webp" width="90" alt=""/>
+  <img src="images/sticker-sleep.webp" width="90" alt=""/>
 </p>
 
 <p align="center">
