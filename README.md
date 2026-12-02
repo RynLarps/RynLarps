@@ -25,9 +25,9 @@
     <td width="68%" valign="middle">
       I'm <b>Ryan</b>, a student from Dumaguete City, Philippines. I like building things, both physical and digital, messing around with new tech, and solving problems. I'm also a gamer, and I can't deny that.
       <br/><br/>
+      <b>Age:</b> 16<br/>
       <b>Based in:</b> Dumaguete City, PH<br/>
       <b>Focus:</b> AI, robotics and building stuff<br/>
-      <b>RSTW 2024:</b> 1st place, line following robot<br/>
       <b>Off the clock:</b> MLBB, Zenless Zone Zero, CODM, Minecraft, Dead Cells
     </td>
     <td width="32%" align="center" valign="middle">
@@ -35,6 +35,10 @@
     </td>
   </tr>
 </table>
+
+## Achievements
+
+- **RSTW 2024:** 1st place, line following robot
 
 ## Currently
 
