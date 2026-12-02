@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner-top.webp" width="100%" alt="banner"/>
+  <img src="images/banner-top.avif" width="100%" alt="banner"/>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="images/miyabi-katana.webp" align="right" width="230" alt=""/>
+<img src="images/miyabi-katana.avif" align="right" width="230" alt=""/>
 
 ### <img src="https://img.shields.io/badge/-E0303F?style=flat-square" height="14"/> about me
 
@@ -69,7 +69,7 @@ I'm Ryan, a student from Dumaguete City, Philippines 🇵🇭. I like building t
 </table>
 
 <p align="center">
-  <img src="images/banner-bottom.webp" width="100%" alt="banner"/>
+  <img src="images/banner-bottom.avif" width="100%" alt="banner"/>
 </p>
 
 <p align="center">
