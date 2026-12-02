@@ -3,10 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=6FE3F0&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Ryn+(pronounced+%22Rin%22);Student+from+Dumaguete+City%2C+PH;Training+for+IOAI+2027;Builder.+Tinkerer.+Gamer." alt="Hi, I'm Ryn"/>
-</p>
-
-<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=6FE3F0&center=true&vCenter=true&width=520&height=34&lines=Hi%2C+I'm+Ryn+(pronounced+%22Rin%22);Student+from+Dumaguete+City%2C+PH;Training+for+IOAI+2027;Builder.+Tinkerer.+Gamer." alt="Hi, I'm Ryn"/>
+  <br/>
   <a href="https://ryn-database.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0E1A24?style=for-the-badge&logo=netlify&logoColor=6FE3F0" alt="Portfolio"/></a>
   <a href="https://www.instagram.com/itsraevyn_"><img src="https://img.shields.io/badge/Instagram-0E1A24?style=for-the-badge&logo=instagram&logoColor=6FE3F0" alt="Instagram"/></a>
   <a href="https://www.tiktok.com/@rynthologist"><img src="https://img.shields.io/badge/TikTok-0E1A24?style=for-the-badge&logo=tiktok&logoColor=6FE3F0" alt="TikTok"/></a>
