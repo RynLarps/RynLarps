@@ -38,38 +38,49 @@
 
 <table>
   <tr>
-    <td valign="middle">
+    <td width="800" valign="middle">
       <b>RSTW 2024:</b> 1st place, line following robot
     </td>
-    <td width="150" align="center" valign="middle">
-      <img src="images/sticker-wink.webp" width="140" height="140" alt="Miyabi winking"/>
+    <td width="180" align="center" valign="middle">
+      <img src="images/sticker-wink.webp" width="150" alt="Miyabi winking"/>
     </td>
   </tr>
 </table>
 
 ## Currently
 
-<img align="right" width="150" src="images/sticker-locked.webp" alt="Miyabi locked in"/>
-
-- **Training** for the IOAI 2027 Philippine team selection
-- **Studying** Python and data, classical ML, and deep learning
-- **Aiming** for the national final in February 2027
+<table>
+  <tr>
+    <td width="800" valign="middle">
+      <b>Training</b> for the IOAI 2027 Philippine team selection<br/><br/>
+      <b>Studying</b> Python and data, classical ML, and deep learning<br/><br/>
+      <b>Aiming</b> for the national final in February 2027
+    </td>
+    <td width="180" align="center" valign="middle">
+      <img src="images/sticker-locked.webp" width="150" alt="Miyabi locked in"/>
+    </td>
+  </tr>
+</table>
 
 ## Tech Stack
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Python, C++, JavaScript, HTML, CSS" title="Python, C++, JavaScript, HTML, CSS"/>
-
-<img align="right" width="140" src="images/sticker-desk.webp" alt="Miyabi at her desk"/>
-
-**AI & ML**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="PyTorch, scikit-learn" title="PyTorch, scikit-learn"/>
-
-**Frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=react,vue,nodejs,vite" alt="React, Vue, Node.js, Vite" title="React, Vue, Node.js, Vite"/>
-
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,netlify,godot,arduino" alt="Git, GitHub, GitHub Actions, VS Code, Netlify, Godot, Arduino" title="Git, GitHub, GitHub Actions, VS Code, Netlify, Godot, Arduino"/>
+<table>
+  <tr>
+    <td width="800" valign="middle">
+      <b>Languages</b><br/>
+      <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Python, C++, JavaScript, HTML, CSS" title="Python, C++, JavaScript, HTML, CSS"/><br/><br/>
+      <b>AI &amp; ML</b><br/>
+      <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="PyTorch, scikit-learn" title="PyTorch, scikit-learn"/><br/><br/>
+      <b>Frameworks</b><br/>
+      <img src="https://skillicons.dev/icons?i=react,vue,nodejs,vite" alt="React, Vue, Node.js, Vite" title="React, Vue, Node.js, Vite"/><br/><br/>
+      <b>Tools</b><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,netlify,godot,arduino" alt="Git, GitHub, GitHub Actions, VS Code, Netlify, Godot, Arduino" title="Git, GitHub, GitHub Actions, VS Code, Netlify, Godot, Arduino"/>
+    </td>
+    <td width="180" align="center" valign="middle">
+      <img src="images/sticker-desk.webp" width="150" alt="Miyabi at her desk"/>
+    </td>
+  </tr>
+</table>
 
 ## Activity
 
@@ -79,10 +90,6 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/RynLarps/RynLarps/output/snake.svg" width="100%" alt="Contribution snake"/>
-</p>
-
-<p align="right">
-  <img src="images/sticker-snack.webp" width="140" alt="Miyabi snacking"/>
 </p>
 
 <p align="center">
@@ -96,6 +103,7 @@
 </p>
 
 <p align="center">
+  <img src="images/sticker-snack.webp" width="140" alt="Miyabi snacking"/>
   <img src="images/sticker-sleep.webp" width="140" alt="Miyabi asleep"/>
 </p>
 
