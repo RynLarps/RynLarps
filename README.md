@@ -14,17 +14,26 @@
   <a href="mailto:redibles.studio.mpeg@gmail.com"><img src="https://img.shields.io/badge/Email-0E1A24?style=for-the-badge&logo=gmail&logoColor=6FE3F0" alt="Email"/></a>
 </p>
 
+<p align="center">
+  <img src="images/divider.svg" width="100%" alt=""/>
+</p>
+
 ## About Me
 
 <img src="images/miyabi-sticker.avif" align="right" width="170" alt="Chibi Miyabi"/>
 
 I'm Ryan, a student from Dumaguete City, Philippines. I like building things, both physical and digital, messing around with new tech, and solving problems. I'm also a gamer, and I can't deny that.
 
-- **IOAI 2027:** Training to make the Philippine team
 - **RSTW 2024:** 1st place, line following robot
 - **Off the clock:** MLBB, Zenless Zone Zero, CODM, Minecraft, Dead Cells
 
 <br clear="right"/>
+
+## Currently
+
+- **Training** for the IOAI 2027 Philippine team selection
+- **Studying** Python and data, classical ML, and deep learning
+- **Aiming** for the national final in February 2027
 
 ## Tech Stack
 
@@ -42,7 +51,15 @@ I'm Ryan, a student from Dumaguete City, Philippines. I like building things, bo
 **[RYN // Personal Database](https://ryn-database.netlify.app)**<br/>
 My portfolio site, built with React and Vite.
 
-<br/>
+<p align="center">
+  <img src="images/divider.svg" width="100%" alt=""/>
+</p>
+
+## Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=RynLarps&background=0E1A24&border=1E5A66&ring=E0303F&fire=E0303F&currStreakNum=6FE3F0&sideNums=6FE3F0&currStreakLabel=E0303F&sideLabels=C9D6DF&dates=7F96A3&stroke=1E5A66" width="560" alt="GitHub streak"/>
+</p>
 
 <p align="center">
   <img src="images/banner-bottom.avif" width="100%" alt="banner"/>
