@@ -56,15 +56,6 @@
 **Tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,netlify,godot,arduino" alt="Git, GitHub, GitHub Actions, VS Code, Netlify, Godot, Arduino" title="Git, GitHub, GitHub Actions, VS Code, Netlify, Godot, Arduino"/>
 
-## Projects
-
-**[RYN // Personal Database](https://ryn-database.netlify.app)**<br/>
-My portfolio site, built with React and Vite.
-
-<p align="center">
-  <img src="images/divider.svg" width="100%" alt=""/>
-</p>
-
 ## Activity
 
 <p align="center">
@@ -73,6 +64,10 @@ My portfolio site, built with React and Vite.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/RynLarps/RynLarps/output/snake.svg" width="100%" alt="Contribution snake"/>
+</p>
+
+<p align="center">
+  <img src="images/divider.svg" width="100%" alt=""/>
 </p>
 
 <p align="center">
