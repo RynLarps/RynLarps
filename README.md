@@ -73,15 +73,11 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RynLarps&label=PROFILE+VIEWS&color=1E5A66&labelColor=0E1A24&style=for-the-badge" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/RynLarps?label=FOLLOWERS&labelColor=0E1A24&color=1E5A66&style=for-the-badge" alt="Followers"/>
-  <img src="https://img.shields.io/github/last-commit/RynLarps/RynLarps?label=LAST+UPDATED&labelColor=0E1A24&color=1E5A66&style=for-the-badge" alt="Last updated"/>
+  <img src="https://komarev.com/ghpvc/?username=RynLarps&label=PROFILE+VIEWS&color=1E5A66&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/RynLarps?label=FOLLOWERS&color=1E5A66&style=for-the-badge" alt="Followers"/>
+  <img src="https://img.shields.io/github/last-commit/RynLarps/RynLarps?label=LAST+UPDATED&color=1E5A66&style=for-the-badge" alt="Last updated"/>
 </p>
 
 <p align="center">
-  <sub><b>© 2026 Ryn</b> &nbsp;·&nbsp; Dumaguete City, PH &nbsp;·&nbsp; thanks for stopping by</sub>
-</p>
-
-<p align="center">
-  <img src="images/divider.svg" width="100%" alt=""/>
+  <img src="images/footer.svg" width="100%" alt="© 2026 Ryn · Dumaguete City, PH"/>
 </p>
