@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="images/divider.svg" width="100%" alt=""/>
-</p>
-
 ## About Me
 
 <table>
